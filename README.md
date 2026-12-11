@@ -1,30 +1,13 @@
 <!-- Header Banner (Dynamic Capsule Render) -->
+<!-- Header Banner (Working SVG) -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:3B82F6,100:8B5CF6&height=200&section=header&text=SOUMI%20SAIN&fontSize=55&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=Full-Stack%20Developer%20%7C%20AI%20%26%20Backend%20Enthusiast%20%7C%20Problem%20Solver&descAlignY=60&descSize=16" width="100%" />
+  <img src="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake-dark.svg" alt="Header Animation" width="100%" />
 </div>
 
 <!-- Typing SVG Animation -->
 <div align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=2nd-Year+B.Tech+CSE+Student+%40+JIS+College+of+Engineering;Building+Scalable+Web+Apps+%26+Intelligent+Systems;Passionate+about+DSA%2C+Clean+Code+%26+System+Architecture;Turning+Complex+Ideas+into+Real-World+Software" alt="Typing SVG" />
-  </a>
-</div>
-
-<br/>
-
-<!-- Social & Action Badges -->
-<div align="center">
-  <a href="https://your-portfolio-link.vercel.app" target="_blank">
-    <img src="https://img.shields.io/badge/PORTFOLIO-LIVE_SITE-FF5722?style=for-the-badge&logo=vercel&logoColor=white" />
-  </a>
-  <a href="https://linkedin.com/in/YOUR_LINKEDIN" target="_blank">
-    <img src="https://img.shields.io/badge/LINKEDIN-CONNECT-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="mailto:soumisain@gmail.com">
-    <img src="https://img.shields.io/badge/GMAIL-CONTACT_ME-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-  <a href="https://leetcode.com/YOUR_LEETCODE" target="_blank">
-    <img src="https://img.shields.io/badge/LEETCODE-PROFILE-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&pause=1000&color=38BDF8&center=true&vCenter=true&width=750&lines=HI%2C+I'M+SOUMI+SAIN+%F0%9F%91%8B;2nd-Year+B.Tech+CSE+Student+%40+JISCE;Full-Stack+Developer+%7C+Problem+Solver;Building+Scalable+%26+Impactful+Software" alt="Typing SVG" />
   </a>
 </div>
 
