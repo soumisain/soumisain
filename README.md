@@ -82,17 +82,22 @@ From writing memory-efficient algorithms in C/C++ to developing full-stack, data
 | **Project Name 3** | Core CS / DSA or Java OOP based project with clean architecture. | `Java` `C++` `File I/O` | [Code](#) |
 
 ---
-
-### 📊 GitHub Analytics
-
+## Github Stats  
 <div align="center">
-  <img height="170em" src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true" />
-  <img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&langs_count=8&theme=tokyonight&hide_border=true" />
+  <img src="https://streak-stats.demolab.com/?user=ritikkumar-07&show_icons=true&border_radius=10&size_weight=0.5&count_weight=0.5&theme=react" alt="GitHub Streak" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ritikkumar-07&theme=react" alt="Profile Details" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=ritikkumar-07&theme=react" alt="Stats" /> 
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=ritikkumar-07&theme=react" alt="Top Languages by Commit" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=ritikkumar-07&theme=react&utcOffset=5.5" alt="Commits (IST)" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=ritikkumar-07&theme=react" alt="Top Languages by Repo" />
 </div>
 
+<br />
+
 <div align="center">
-  <img src="https://streak-stats.demolab.com?user=YOUR_GITHUB_USERNAME&theme=tokyonight&hide_border=true" />
+  <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" />
 </div>
+
 
 <!-- Footer Wave -->
 <div align="center">
