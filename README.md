@@ -84,12 +84,12 @@ From writing memory-efficient algorithms in C/C++ to developing full-stack, data
 ---
 ## Github Stats  
 <div align="center">
-  <img src="https://streak-stats.demolab.com/?user=ritikkumar-07&show_icons=true&border_radius=10&size_weight=0.5&count_weight=0.5&theme=react" alt="GitHub Streak" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ritikkumar-07&theme=react" alt="Profile Details" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=ritikkumar-07&theme=react" alt="Stats" /> 
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=ritikkumar-07&theme=react" alt="Top Languages by Commit" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=ritikkumar-07&theme=react&utcOffset=5.5" alt="Commits (IST)" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=ritikkumar-07&theme=react" alt="Top Languages by Repo" />
+  <img src="https://streak-stats.demolab.com/?user=soumisain&show_icons=true&border_radius=10&size_weight=0.5&count_weight=0.5&theme=react" alt="GitHub Streak" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=soumisain&theme=react" alt="Profile Details" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=soumisain&theme=react" alt="Stats" /> 
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=soumisain&theme=react" alt="Top Languages by Commit" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=soumisain&theme=react&utcOffset=5.5" alt="Commits (IST)" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=soumisain&theme=react" alt="Top Languages by Repo" />
 </div>
 
 <br />
